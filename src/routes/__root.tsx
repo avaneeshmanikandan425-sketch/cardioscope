@@ -81,11 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "A student-built screening tool that reads single-lead ECGs, flags arrhythmias, and measures its own accuracy the honest way." },
       { name: "author", content: "Avaneesh Manikandan & Devaj Vohra" },
       { property: "og:title", content: "CardioScope — Honest ECG Arrhythmia Screening" },
-      { property: "og:description", content: "Single-lead ECG arrhythmia screening — and an honest look at why most ECG-AI numbers are too good to be true." },
+      { property: "og:description", content: "A student-built screening tool that reads single-lead ECGs, flags arrhythmias, and measures its own accuracy the honest way." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "CardioScope" },
-      { name: "twitter:description", content: "Honest single-lead ECG arrhythmia screening — a passion project." },
+      { name: "twitter:title", content: "CardioScope — Honest ECG Arrhythmia Screening" },
+      { name: "twitter:description", content: "A student-built screening tool that reads single-lead ECGs, flags arrhythmias, and measures its own accuracy the honest way." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/a62fee27-358d-42af-9f1d-f0bdc9154477" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/a62fee27-358d-42af-9f1d-f0bdc9154477" },
     ],
     links: [
       {
